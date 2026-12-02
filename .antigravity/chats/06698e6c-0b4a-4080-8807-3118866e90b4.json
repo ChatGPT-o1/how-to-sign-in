@@ -28,6 +28,30 @@
       "created_at": "2026-12-02T16:05:29.216Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "cc614c3c-0bc5-4e99-bdd7-e2d2d97e436c",
+      "role": "user",
+      "content": "What model are you",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T16:07:18.053Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "67246acd-5a6d-4d5e-8e14-914fe07e53de",
+      "role": "agent",
+      "content": "I'm Gemini 4 Neon, a large language model built by Google.",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "cc614c3c-0bc5-4e99-bdd7-e2d2d97e436c",
+      "created_at": "2026-12-02T16:07:28.407Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
