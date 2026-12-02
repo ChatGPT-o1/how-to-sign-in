@@ -52,6 +52,30 @@
       "created_at": "2026-12-02T16:07:28.407Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "f4afbee5-c8f0-4da6-9c0a-017fe62b402f",
+      "role": "user",
+      "content": "Can you log into GitHub",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T16:24:26.341Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "ac438387-8cdd-4946-a3c2-ddcfe6d26619",
+      "role": "agent",
+      "content": "No, I can't log into GitHub or create a repository for you.\n\nTo sign in and connect this project to GitHub, tap the **GitHub** mark at the top of the chat to connect a repository — your whole project history will go there automatically when you do.",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "f4afbee5-c8f0-4da6-9c0a-017fe62b402f",
+      "created_at": "2026-12-02T16:24:40.879Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
