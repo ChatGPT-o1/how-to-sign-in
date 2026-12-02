@@ -76,6 +76,30 @@
       "created_at": "2026-12-02T16:24:40.879Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "e2d2bbcf-9697-4ec9-ae9f-ff1a4cd63c9b",
+      "role": "user",
+      "content": "Hi",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-medium",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T17:52:50.918Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "a6a7a905-5c74-45f6-ab0a-584be08fc397",
+      "role": "agent",
+      "content": "Hi! How can I help you with your project today?",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-medium",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "e2d2bbcf-9697-4ec9-ae9f-ff1a4cd63c9b",
+      "created_at": "2026-12-02T17:52:59.794Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
